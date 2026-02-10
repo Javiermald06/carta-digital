@@ -1,0 +1,85 @@
+:root {
+    --fondo: #2c1a14;      /* Marrón oscuro */
+    --detalle: #e9c496;    /* Color crema/dorado */
+    --texto: #ffffff;      /* Blanco */
+}
+
+body {
+    background-color: var(--fondo);
+    color: var(--texto);
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    max-width: 900px;
+    width: 100%;
+    border: 1px solid var(--detalle);
+    padding: 40px;
+    border-radius: 4px;
+    margin-top: 20px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 3.5rem;
+    color: var(--texto);
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    letter-spacing: 8px;
+    font-weight: lighter;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+}
+
+h2 {
+    color: var(--texto);
+    border-bottom: 2px solid var(--detalle);
+    padding-bottom: 5px;
+    font-size: 1.4rem;
+    text-transform: uppercase;
+    margin-top: 30px;
+    letter-spacing: 2px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 1.1rem;
+    border-bottom: 1px dotted rgba(233, 196, 150, 0.2); /* Línea sutil entre items */
+}
+
+.precio {
+    color: var(--detalle);
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+/* Ajuste para celulares */
+@media (max-width: 700px) {
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 2.5rem;
+    }
+}
